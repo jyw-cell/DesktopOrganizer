@@ -1,0 +1,13 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Local environments and build products
+.venv/
+.build-env/
+build/
+dist/
+
+# Local editor settings
+.idea/
+.vscode/
