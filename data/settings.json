@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "settings": {
+    "conflict_policy": "auto_rename",
+    "auto_organize_enabled": false,
+    "auto_organize_time": "22:00",
+    "minimize_to_tray": true,
+    "last_auto_run_date": ""
+  }
+}
